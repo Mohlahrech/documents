@@ -1,0 +1,2 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_rag_pos_don_credit_rag_pos_don_credit,rag_pos_don_credit.rag_pos_don_credit,model_rag_pos_don_credit_rag_pos_don_credit,base.group_user,1,1,1,1
